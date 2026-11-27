@@ -1,3 +1,4 @@
+number = input("Enter vehicle number: ")
 vehicle = input("Enter vehicle type: ")
 hours = int(input("Enter parking hours: "))
 
@@ -10,6 +11,7 @@ elif vehicle == "heavy":
 else:
     fee = 0
 
+print("Vehicle Number:", number)
 print("Vehicle Type:", vehicle)
 print("Parking Hours:", hours)
-print("Total Parking Fee: Rs.", fee)
+print("Total Fee: Rs.", fee)
